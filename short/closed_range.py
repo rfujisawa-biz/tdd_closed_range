@@ -15,3 +15,6 @@ class ClosedRangeRefactor:
     def __init__(self, x, y):
         self.lower_bound = x
         self.upper_bound = y
+
+    def __str__(self):
+        return f"[{self.lower_bound},{self.upper_bound}]"
