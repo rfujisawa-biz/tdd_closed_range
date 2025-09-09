@@ -72,6 +72,7 @@ class TestClosedRangeRefactor:
             crr = ClosedRangeRefactor(x, y)
             actual = str(crr)
             assert actual == f"[{x},{y}]"
+
     class TestJudgeInputNumberInlucdes:
         def test_includes_n(self):
             x = 3
