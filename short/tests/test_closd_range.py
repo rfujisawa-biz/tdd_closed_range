@@ -48,3 +48,11 @@ class TestClosedRange:
             cr = ClosedRange()
             actual = cr.is_included(8)
             assert actual == "Not included"
+
+class TestClosedRangeRefactor:
+    class TestBounds:
+        def test_lower_bound_is_x(self):
+            x = 3
+            crr = ClosedRangeRefactor()
+            actual = crr.lower_bound
+            assert actual == x
