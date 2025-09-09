@@ -33,3 +33,8 @@ class TestClosedRange:
             cr = ClosedRange()
             actual = cr.is_included(5)
             assert actual == "Included"
+
+        def test_includes_7(self):
+            cr = ClosedRange()
+            actual = cr.is_included(7)
+            assert actual == "Included"
