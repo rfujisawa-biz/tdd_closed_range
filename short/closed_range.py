@@ -22,3 +22,4 @@ class ClosedRangeRefactor:
     def is_included(self, n): 
         if (self.lower_bound <= n <= self.upper_bound):
             return "Included"
+        return "Not included"
