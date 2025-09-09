@@ -7,7 +7,6 @@ class ClosedRange:
         return f"[{self.lower_bound},{self.upper_bound}]"
     
     def is_included(self, n):
-        if (n == 3 or n == 5 or n == 7):
+        if (n >= 3 and n <= 7):
             return "Included"
-        if (n == 2 or n == 8):
-            return "Not included"
+        return "Not included"
