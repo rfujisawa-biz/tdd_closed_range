@@ -81,3 +81,11 @@ class TestClosedRangeRefactor:
             crr = ClosedRangeRefactor(x, y)
             actual = crr.is_included(n)
             assert actual == "Included"
+
+        def test_not_includes_n(self):
+            x = 3
+            y = 7
+            n = 10
+            crr = ClosedRangeRefactor(x, y)
+            actual = crr.is_included(n)
+            assert actual == "Not included"
