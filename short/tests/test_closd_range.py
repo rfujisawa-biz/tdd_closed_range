@@ -16,3 +16,9 @@ class TestClosedRange:
             cr = ClosedRange()
             actual = cr.upper_bound
             assert actual == 7
+
+    class TestReturnString:
+        def test_return_string(self):
+            cr = ClosedRange()
+            actual = cr.to_string()
+            assert actual == "[3,7]"
