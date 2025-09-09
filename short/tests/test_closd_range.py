@@ -10,6 +10,7 @@ class TestPython:
         cr = ClosedRange()
         actual = cr.lower_bound
         assert actual == 3
+
     def test_upper_bound_is_7(self):
         cr = ClosedRange()
         actual = cr.upper_bound
