@@ -5,13 +5,14 @@ import pytest
 
 from closed_range import ClosedRange
 
-class TestPython:
-    def test_lower_bound_is_3(self):
-        cr = ClosedRange()
-        actual = cr.lower_bound
-        assert actual == 3
+class TestClosedRange:
+    class TestBounds:
+        def test_lower_bound_is_3(self):
+            cr = ClosedRange()
+            actual = cr.lower_bound
+            assert actual == 3
 
-    def test_upper_bound_is_7(self):
-        cr = ClosedRange()
-        actual = cr.upper_bound
-        assert actual == 7
+        def test_upper_bound_is_7(self):
+            cr = ClosedRange()
+            actual = cr.upper_bound
+            assert actual == 7
