@@ -12,9 +12,9 @@ class ClosedRange:
         return "Not included"
 
 class ClosedRangeRefactor:
-    def __init__(self, x, y):
-        self.lower_bound = x
-        self.upper_bound = y
+    def __init__(self, lower_bound, upper_bound):
+        self.lower_bound = lower_bound
+        self.upper_bound = upper_bound
 
     def __str__(self):
         return f"[{self.lower_bound},{self.upper_bound}]"
