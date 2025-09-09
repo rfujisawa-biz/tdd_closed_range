@@ -18,3 +18,7 @@ class ClosedRangeRefactor:
 
     def __str__(self):
         return f"[{self.lower_bound},{self.upper_bound}]"
+    
+    def is_included(self, n): 
+        if (n >= self.lower_bound and n <= self.upper_bound):
+            return "Included"
