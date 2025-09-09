@@ -64,3 +64,11 @@ class TestClosedRangeRefactor:
             crr = ClosedRangeRefactor(x, y)
             actual = crr.upper_bound
             assert actual == y
+
+    class TestReturnString:
+        def test_return_string(self):
+            x = 3
+            y = 7
+            crr = ClosedRangeRefactor(x, y)
+            actual = str(crr)
+            assert actual == f"[{x},{y}]"
