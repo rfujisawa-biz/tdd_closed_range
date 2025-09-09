@@ -5,3 +5,6 @@ class ClosedRange:
 
     def to_string(self):
         return f"[{self.lower_bound},{self.upper_bound}]"
+    
+    def is_included(self, n):
+        return "Included"
