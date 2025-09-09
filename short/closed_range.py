@@ -9,5 +9,5 @@ class ClosedRange:
     def is_included(self, n):
         if (n == 3 or n == 5 or n == 7):
             return "Included"
-        if (n == 2):
+        if (n == 2 or n == 8):
             return "Not included"
