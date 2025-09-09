@@ -4,4 +4,4 @@ class ClosedRange:
         self.upper_bound = 7
 
     def to_string(self):
-        return "[3,7]"
+        return f"[{self.lower_bound},{self.upper_bound}]"
