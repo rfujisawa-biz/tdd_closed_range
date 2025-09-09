@@ -10,3 +10,7 @@ class ClosedRange:
         if (n >= 3 and n <= 7):
             return "Included"
         return "Not included"
+
+class ClosedRangeRefactor:
+    def __init__(self, x):
+        self.lower_bound = x

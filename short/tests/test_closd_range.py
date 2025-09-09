@@ -3,7 +3,7 @@ sys.path.append("/Users/kanon.tokubuchi/workspace/tddbc/tdd_closed_range/short")
 
 import pytest
 
-from closed_range import ClosedRange
+from closed_range import ClosedRange, ClosedRangeRefactor
 
 class TestClosedRange:
     class TestBounds:
@@ -53,6 +53,6 @@ class TestClosedRangeRefactor:
     class TestBounds:
         def test_lower_bound_is_x(self):
             x = 3
-            crr = ClosedRangeRefactor()
+            crr = ClosedRangeRefactor(x)
             actual = crr.lower_bound
             assert actual == x
