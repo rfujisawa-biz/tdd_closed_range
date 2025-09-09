@@ -22,3 +22,9 @@ class TestClosedRange:
             cr = ClosedRange()
             actual = cr.to_string()
             assert actual == "[3,7]"
+
+    class TestJudgeInputNumberInlucdes:
+        def test_includes_3(self):
+            cr = ClosedRange()
+            actual = cr.is_included(3)
+            assert actual == "Included"
