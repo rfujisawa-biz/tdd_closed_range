@@ -57,6 +57,7 @@ class TestClosedRangeRefactor:
             crr = ClosedRangeRefactor(x, y)
             actual = crr.lower_bound
             assert actual == x
+
         def test_upper_bound_is_y(self):
             x = 3
             y = 7
