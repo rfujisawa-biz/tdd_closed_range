@@ -1,0 +1,3 @@
+class ClosedRange:
+    pass
+
