@@ -53,11 +53,13 @@ class TestClosedRangeRefactor:
     class TestBounds:
         def test_lower_bound_is_x(self):
             x = 3
-            crr = ClosedRangeRefactor(x)
+            y = 7
+            crr = ClosedRangeRefactor(x, y)
             actual = crr.lower_bound
             assert actual == x
         def test_upper_bound_is_y(self):
+            x = 3
             y = 7
-            crr = ClosedRangeRefactor(y)
+            crr = ClosedRangeRefactor(x, y)
             actual = crr.upper_bound
             assert actual == y
