@@ -20,7 +20,7 @@ class TestClosedRange:
     class TestReturnString:
         def test_return_string(self):
             cr = ClosedRange()
-            actual = cr.to_string()
+            actual = str(cr)
             assert actual == "[3,7]"
 
     class TestJudgeInputNumberInlucdes:
