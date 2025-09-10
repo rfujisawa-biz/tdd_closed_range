@@ -1,1 +1,2 @@
-short/setup.cfg
+__pycache__/
+short/.DS_Store

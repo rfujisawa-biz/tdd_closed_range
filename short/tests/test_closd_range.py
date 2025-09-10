@@ -1,5 +1,6 @@
 import sys
-sys.path.append("/Users/kanon.tokubuchi/workspace/tddbc/tdd_closed_range/short")
+import os
+sys.path.append(f"{os.environ["HOME"]}/Projects/tdd_closed_range/short")
 
 import pytest
 
@@ -89,3 +90,10 @@ class TestClosedRangeRefactor:
             crr = ClosedRangeRefactor(x, y)
             actual = crr.is_included(n)
             assert actual == "Not included"
+    class TestPrecondition:
+        def test_is_bounds_integer(self):
+            x = 3
+            y = 7
+            crr = ClosedRangeRefactor(x, y)
+            actual = isinstance(crr.lower_bound, int) and isinstance(crr.upper_bound, int)
+            assert actual == True
